@@ -27,4 +27,5 @@ Python并没有真正的私有化支持，但可用下划线得到伪私有。
 ## 后注
 
 1.[Python的伪私有属性](http://www.cnblogs.com/blackmatrix/p/5600830.html)
+
 2.[Python类私有方法的陷阱](https://blog.csdn.net/thomashtq/article/details/46817591)
