@@ -173,8 +173,8 @@ with open("x.txt") as f1, open('xxx.txt') as f2:
 
 ## 后注
 
-[Python 的 with用法](https://blog.csdn.net/bitcarmanlee/article/details/52745676)
-
+* 1.[Python 的 with用法](https://blog.csdn.net/bitcarmanlee/article/details/52745676)
+* 2.[浅谈 Python 的 with 语句](https://www.ibm.com/developerworks/cn/opensource/os-cn-pythonwith/index.html)
 
 
 
