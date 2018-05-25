@@ -103,5 +103,7 @@ while Ture:
 
 每次执行到```x = geniter.next()```时，```square```函数会从上次暂停的位置开始，一直执行到下一个```yield```表达式，将```yield```关键字后的表达式列表返回给调用者，并再次暂停。
 
-```yield```函数的好处
-节省空间和时间，提高效率。
+## 后注
+来自[Python 中的黑暗角落（一）：理解 yield 关键字](https://liam0205.me/2017/06/30/understanding-yield-in-python/)
+
+
