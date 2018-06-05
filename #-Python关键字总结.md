@@ -244,7 +244,6 @@ eg.
 **4.3 assert**
 
 **4.4 yield**
-[Python yieldz关键字小结](https://github.com/zshaolin/My-Python-Wikis/wiki/%23-yield-%E5%85%B3%E9%94%AE%E5%AD%97)
 
 **4.5 exec**
 
